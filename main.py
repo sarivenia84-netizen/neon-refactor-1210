@@ -4,7 +4,8 @@ make.fun competition entry: u-neon-autonomous-small-refactor-214-files-one-line-
 
 This script writes the entry line to /output/entry.txt for the make.fun
 bounty challenge. It creates the output directory if needed and writes
-exactly one line (plus trailing newline).
+exactly one line (plus trailing newline). The entry line must be 1-140
+characters, no newline.
 """
 
 ENTRY_LINE = "fix(deps): updated one version number and indirectly adopted 213 orphaned lockfiles"
